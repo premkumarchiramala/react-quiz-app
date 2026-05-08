@@ -1,0 +1,10 @@
+.result-box {
+  text-align: center;
+  padding: 20px;
+  border: 1px solid #ddd;
+}
+
+button {
+  padding: 12px 20px;
+  margin-top: 20px;
+}
